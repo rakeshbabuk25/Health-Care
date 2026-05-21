@@ -1,0 +1,29 @@
+menu "Guardian Monitor"
+
+config GUARDIAN_SENSOR_SIMULATION
+    bool "Enable synthetic sensor simulation"
+    default y
+    help
+        When enabled, the firmware uses procedurally generated
+        physiological signals instead of real hardware sensors.
+        Disable once physical PPG, microphone, camera, and IMU
+        modules are connected.
+
+config GUARDIAN_USE_THINGSPEAK
+    bool "Use ThingSpeak cloud platform"
+    default n
+    help
+        When enabled, sends data to ThingSpeak instead of MQTT.
+        Requires ThingSpeak API key configuration.
+
+config GUARDIAN_THINGSPEAK_API_KEY
+    string "ThingSpeak Write API Key"
+    default ""
+    depends on GUARDIAN_USE_THINGSPEAK
+    help
+        Your ThingSpeak channel Write API Key.
+        Get it from: https://thingspeak.com/channels/YOUR_CHANNEL_ID/api_keys
+
+endmenu
+
+

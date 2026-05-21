@@ -1,0 +1,5 @@
+CONFIG_GUARDIAN_WIFI_SSID="your-ssid"
+CONFIG_GUARDIAN_WIFI_PASSWORD="your-password"
+
+
+

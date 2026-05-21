@@ -1,0 +1,33 @@
+# Build artifacts
+firmware/build/
+firmware/sdkconfig
+firmware/sdkconfig.old
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+ml/training/.venv*/
+ml/training/.venv311/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model artifacts (keep structure, ignore large binaries if needed)
+# ml/training/artifacts/*.keras
+# ml/training/artifacts/*.tflite
+
+# Logs
+*.log
+
+
